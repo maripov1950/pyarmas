@@ -1,0 +1,46 @@
+[
+ {
+  "label": "stdlib-toplevel",
+  "funksiyalar": 6507,
+  "build_xato": 0,
+  "graflar": 6507,
+  "round_trip_xato": 0,
+  "k_max": 2,
+  "k_o_rtacha": 1.538,
+  "k_le2": 6507,
+  "n_median": 6,
+  "n_max": 177,
+  "compact_cells": 117656,
+  "csr_cells": 143334,
+  "dense_cells": 1504555,
+  "compact_csr_nisbat": 0.821,
+  "compact_dense_nisbat": 0.0782,
+  "compact_kichik_funksiya": 6507,
+  "k_taqsimot": {
+   "1": 3009,
+   "2": 3498
+  }
+ },
+ {
+  "label": "open-6",
+  "funksiyalar": 3145,
+  "build_xato": 0,
+  "graflar": 3145,
+  "round_trip_xato": 0,
+  "k_max": 2,
+  "k_o_rtacha": 1.48,
+  "k_le2": 3145,
+  "n_median": 6,
+  "n_max": 139,
+  "compact_cells": 48625,
+  "csr_cells": 60504,
+  "dense_cells": 533018,
+  "compact_csr_nisbat": 0.804,
+  "compact_dense_nisbat": 0.09123,
+  "compact_kichik_funksiya": 3145,
+  "k_taqsimot": {
+   "1": 1636,
+   "2": 1509
+  }
+ }
+]
