@@ -1,4 +1,5 @@
 scipy
 numpy
 matplotlib
+coverage
 # ixtiyoriy (taqqoslash): pynguin==0.48.0
