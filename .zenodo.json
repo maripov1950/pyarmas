@@ -1,0 +1,8 @@
+{
+  "title": "PyARMAS: graph-based optimal test-path generation for Python programs",
+  "upload_type": "software",
+  "description": "Tool that builds control-flow graphs of Python functions and generates a minimal set of test paths covering all branches (ARMAS heuristic with minimum-flow stage ARMAS-MF and a minimality certificate).",
+  "creators": [{"name": "Aripov, Masud", "affiliation": "Kokand State University"}],
+  "license": "MIT",
+  "keywords": ["branch coverage", "control-flow graph", "test path generation", "Python"]
+}

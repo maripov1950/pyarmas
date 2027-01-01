@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Agar ushbu vositadan foydalansangiz, iltimos, quyidagicha iqtibos keltiring."
+title: "PyARMAS"
+type: software
+authors:
+  - family-names: Aripov
+    given-names: Masud
+    affiliation: "Kokand State University"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-31"
